@@ -1,5 +1,5 @@
 {% set name = "ampform-dpd" %}
-{% set version = "0.4.4" %}
+{% set version = "0.4.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ampform_dpd-{{ version }}.tar.gz
-  sha256: d00b707382fd9dc05a2e9d601298cb64014b7bec4e78d6b75456a8f330171062
+  sha256: 6430df1dfc3b89ccbca622a6e37b124b4ed8316aea1495c7ba686db21a2af2e6
 
 build:
   noarch: python
